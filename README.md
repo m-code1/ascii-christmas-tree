@@ -49,6 +49,8 @@ py -3.12 ascii_christmas_tree.py
 
 ![ASCII Christmas Tree](screenshots/christmas-tree.png)
 
+![ASCII Christmas Tree](screenshots/christmas-tree-2.png)
+
 
 
 ## 👨‍💻 Author
