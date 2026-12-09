@@ -44,6 +44,13 @@ py -3.12 ascii_christmas_tree.py
 | R | Replay animation |
 | Esc | Exit |
 
+
+## 📸 Preview
+
+![ASCII Christmas Tree](screenshots/christmas-tree.png)
+
+
+
 ## 👨‍💻 Author
 
 **m-code1**
